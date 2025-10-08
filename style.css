@@ -13,20 +13,45 @@ body {
 #main {
     height: 100%;
     width: 100%;
-    background-color: white;
-    padding: 30px;
+    background-color: #FFFFFF;
+    padding: 10px;
     display: flex;
     justify-content: space-around;
     gap: 10px;
     flex-wrap: wrap;
 }
 
+.text {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+}
+
+.text h1 {
+    font-size: 80px;
+    font-weight: 600;
+    color: transparent;
+    background-image: url(https://media.tenor.com/agFP33l54LEAAAAM/sziv%C3%A1rv%C3%A1ny-h%C3%A1tt%C3%A9r-rainbow-background.gif);
+    background-clip: text;
+    background-size: cover;
+}
+
+.text img {
+    width: 100px;
+    border-radius: 20px;
+    position: absolute;
+    right: 5%;
+}
 .card {
     height: 300px;
     width: 310px;
     background-color: white;
     position: relative;
     border-radius: 20px;
+    box-shadow: 10px 20px 30px black;
     overflow: hidden;
     
 }
